@@ -13,7 +13,7 @@ HTML5 是下一代 HTML 标准，大部分现代浏览器已经具备了某些 H
 - 用于绘画的 canvas 元素
 - 用于媒介回放的 video 和 audio 元素
 - 对本地离线存储的更好的支持
-- 新的特殊内容元素，比如 article、footer、header、nav、section
+- 新的特殊内容元素，比如 article、nav、aside、header、footer、figure与figcaption
 - 新的表单控件，比如 calendar、date、time、email、url、search
 
 # 2，Canvas
@@ -182,3 +182,82 @@ sessionStorage 方法针对一个 session 进行数据存储。当用户关闭�
 
 
 ## 4.3 作业
+
+# 5，新的语义元素
+
+## 5.1 article
+
+标签定义独立的内容
+
+```
+<article>
+  <h1>内容标签</h1>
+  <p>这是一个内容标签。</p>
+</article>
+```
+
+## 5.2 nav
+
+标签定义导航链接的部分
+
+```
+<nav>
+    <a href="/html/">HTML</a> |
+    <a href="/css/">CSS</a> |
+    <a href="/js/">JavaScript</a> |
+    <a href="/jquery/">jQuery</a>
+</nav>
+```
+
+## 5.3 aside
+
+aside 标签的内容应与主区域的内容相关
+
+```
+<p>My family and I visited The Epcot center this summer.</p>
+ 
+<aside>
+  <h4>Epcot Center</h4>
+  <p>The Epcot Center is a theme park in Disney World, Florida.</p>
+</aside>
+```
+
+## 5.4 header
+
+描述了文档的头部区域
+
+```
+<article>
+  <header>
+    <h1>Internet Explorer 9</h1>
+    <p><time pubdate datetime="2011-03-15"></time></p>
+  </header>
+  <p>Windows Internet Explorer 9(缩写为 IE9 )是在2011年3月14日21:00发布的</p>
+</article>
+```
+
+## 5.5 footer
+
+描述了文档的底部区域
+
+```
+<footer>
+  <p>Posted by: Hege Refsnes</p>
+  <p><time pubdate datetime="2012-03-01"></time></p>
+</footer>
+```
+
+## 5.6 figure与figcaption
+
+figure：标签规定独立的流内容（图像、图表、照片、代码等等）
+
+figcaption：定义元素的标题，应该被置于 "figure" 元素的第一个或最后一个子元素的位置
+
+```
+<figure>
+  <img src="img_pulpit.jpg" alt="The Pulpit Rock" width="304" height="228">
+  <figcaption>Fig1. - The Pulpit Pock, Norway.</figcaption>
+</figure>
+```
+
+
